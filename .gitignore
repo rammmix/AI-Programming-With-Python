@@ -1,1 +1,4 @@
 *.csv
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
